@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salesforce PD1 Study Hub</title>
+  <meta name="description" content="A 7-day course for the Salesforce Platform Developer I exam: 27 lessons, inline checks, flashcards, practice quizzes and a timed 60-question mock exam.">
+  <script>try{var t=localStorage.getItem("sfpd1.theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side" id="side" aria-label="Course navigation">
+      <a class="brand" href="#/">
+        <span class="logo" aria-hidden="true">&#9729;</span>
+        <span><strong>PD1 Study Hub</strong><small>Platform Developer I &middot; 7 days</small></span>
+      </a>
+      <div class="sidesearch"><input type="search" id="gs" placeholder="Search lessons..." aria-label="Search lessons"></div>
+      <nav class="tools" id="tools" aria-label="Tools">
+        <a href="#/" data-v="home">Home</a>
+        <a href="#/cards" data-v="cards">Flashcards</a>
+        <a href="#/quiz" data-v="quiz">Quiz &amp; mock exam</a>
+        <a href="#/cheat" data-v="cheat">Cheat sheet</a>
+      </nav>
+      <div id="outline" class="outline"></div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="col">
+      <header class="bar">
+        <button class="iconbtn" id="menu" aria-label="Open course menu">&#9776;</button>
+        <div class="barprog" aria-label="Overall progress">
+          <div class="bartxt" id="bartxt"></div>
+          <div class="bar-track"><i id="barfill"></i></div>
+        </div>
+        <button class="iconbtn" id="theme" aria-label="Toggle light and dark theme">&#9788;</button>
+      </header>
+      <main id="view" tabindex="-1"></main>
+      <footer>
+        Unofficial study aid with original practice questions. Confirm exam details in the official
+        <a href="https://trailhead.salesforce.com/credentials/platformdeveloperi" target="_blank" rel="noopener">exam guide</a>.
+        Progress is saved only in this browser.
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/lessons-day1.js"></script>
+  <script src="js/lessons-day2.js"></script>
+  <script src="js/lessons-day3.js"></script>
+  <script src="js/lessons-day4.js"></script>
+  <script src="js/lessons-day5.js"></script>
+  <script src="js/questions-a.js"></script>
+  <script src="js/questions-b.js"></script>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-plan.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
